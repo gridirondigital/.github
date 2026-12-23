@@ -1,5 +1,5 @@
 # .github
-![Gridiron](banner.png)
+<img width="1280" height="320" alt="Gridiron-GitHub-Profile-Banner-1280x320" src="https://github.com/user-attachments/assets/343bc537-7c85-4481-ad20-7ccc1a30ce34" />
 
 ### Curious minds. Honest conversations. Things worth making.
 
